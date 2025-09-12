@@ -5,20 +5,20 @@ It introduced functional programming features, new APIs, and performance improve
 
 🔑 Key Features of Java 8 - 
 
-1️⃣. Lambda Expressions
+1️⃣. Lambda Expressions -
 Enables writing code in a functional style.
 Provides a clear and concise way to represent one-method interfaces (functional interfaces).
 
 -----> Example:
 (a, b) -> a + b
 
-2️⃣. Functional Interfaces
+2️⃣. Functional Interfaces -
 An interface with only one abstract method.
 Annotated with @FunctionalInterface.
 
 -----> Examples: Runnable, Callable, Comparator.
 
-3️⃣. Streams API
+3️⃣. Streams API -
 Introduced to process collections of objects in a functional and declarative way.
 Supports operations like filter, map, reduce, collect.
 
