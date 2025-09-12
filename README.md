@@ -66,6 +66,6 @@ List<String> result = names.stream()
                            .map(String::toUpperCase)
                            .collect(Collectors.toList());
 
-📌 Summary
+📌 Summary -
 Java 8 introduced functional programming concepts, better APIs, and improved developer productivity.
 It marked a big step towards making Java more concise, modern, and flexible.
