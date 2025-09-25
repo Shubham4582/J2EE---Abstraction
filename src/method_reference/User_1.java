@@ -7,11 +7,11 @@ public class User_1 {
 
 	public static void main(String[] args) {
 
-//		Demo obj = Test::print;
+//		Demo_1 obj = Test::print;
 //		obj.m1();
 
 //		Test obj = new Test();
-//		Demo obj1 = obj::print;
+//		Demo_1 obj1 = obj::print;
 //		obj1.m1();
 
 		ArrayList al = new ArrayList();
