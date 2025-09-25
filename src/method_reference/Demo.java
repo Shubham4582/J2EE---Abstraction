@@ -3,5 +3,5 @@ package method_reference;
 @FunctionalInterface
 public interface Demo {
 
-	public void m1();
+	String m1(String str);
 }

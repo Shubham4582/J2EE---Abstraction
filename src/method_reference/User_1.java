@@ -1,8 +1,9 @@
 package method_reference;
 
 import java.util.ArrayList;
+import java.util.function.Consumer;
 
-public class User {
+public class User_1 {
 
 	public static void main(String[] args) {
 
@@ -17,9 +18,13 @@ public class User {
 		al.add(10);
 		al.add(20);
 		al.add(30);
-		al.add(40);
-		al.add(50);
 
-		al.forEach(null);
+		Consumer c = System.out::println;
+		al.forEach(c);
+
+		Consumer c1 = (i) -> {
+			System.out.println(i);
+		};
+		al.forEach(c1);
 	}
 }
