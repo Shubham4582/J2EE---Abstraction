@@ -1,27 +1,26 @@
 package interface_programs;
 
 public class Test {
-	public static void main(String[] args) {
 
-		A obj = new A() {
+	private int a;
 
-			@Override
-			public void show() {
-				System.out.println("Test show()");
-			}
+	private Test() {
+	}
 
-			@Override
-			public void test() {
-				System.out.println("Test test()");
-			}
+	private Test(int a) {
+		this.a = a;
+	}
 
-			@Override
-			public void demo() {
-				System.out.println("Test demo()");
-			}
-		};
-		obj.show();
-		obj.test();
-		obj.demo();
+	static Test obj;
+
+	public static Test getTest() {
+		if (obj == null) {
+			return new Test();
+		}
+		return obj;
+	}
+
+	public int getA() {
+		return a;
 	}
 }

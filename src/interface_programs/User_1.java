@@ -4,7 +4,7 @@ import java.util.ArrayList;
 import java.util.Collections;
 import java.util.Comparator;
 
-public class User {
+public class User_1 {
 	public static void main(String[] args) {
 		Student s1 = new Student(101, "King", "President");
 		Student s2 = new Student(103, "Allen", "Worker");
